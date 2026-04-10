@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Movimientos</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>📦 Inventario</h2>
+        <ul>
+            <li onclick="ir('index.html')">📋 Inventario</li>
+            <li>🔄 Movimientos</li>
+            <li onclick="window.location.href='reportes.html'">📊 Reportes</li>           
+
+        </ul>
+    </aside>
+
+</aside>
+
+<!-- MAIN -->
+<main>
+
+    <div class="topbar">
+        <h1>Movimientos</h1>
+    </div>
+
+    <!-- FORMULARIO -->
+    <div class="form-card">
+
+        <h3>Registrar Movimiento</h3>
+
+        <div class="form-row">
+            <input type="text" id="prodMov" placeholder="Producto">
+            <input type="number" id="cantMov" placeholder="Cantidad">
+            
+            <select id="tipoMov">
+                <option value="Entrada">Entrada</option>
+                <option value="Salida">Salida</option>
+            </select>
+
+            <button onclick="registrarMovimiento()">Guardar</button>
+        </div>
+
+    </div>
+
+    <!-- TABLA -->
+    <div class="tabla-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Tipo</th>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Fecha</th>
+                </tr>
+            </thead>
+            <tbody id="tablaMovimientos"></tbody>
+        </table>
+    </div>
+
+</main>
+    
+</div>
+
+    <!-- MAIN -->
+    <main>
+
+        <div class="topbar">
+            <h1>Movimientos</h1>
+        </div>
+
+        <div class="tabla-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Fecha</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaMovimientos"></tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <div id="reader" style="width:100%; margin-top:20px;"></div>
+<button onclick="iniciarScanner()">Escanear QR</button>
+
+<script src="https://unpkg.com/html5-qrcode"></script>
+ 
+</div>
+
+<script src="js/script.js"></script>
+
+<script>
+function ir(pagina){
+    window.location.href = pagina;
+}
+</script>
+
+</body>
+</html>

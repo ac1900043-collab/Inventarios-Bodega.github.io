@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sistema de Inventario</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>📦 Inventario</h2>
+        <ul>
+            <li>📋 Inventario</li>
+            <li onclick="window.location.href='movimientos.html'">🔄 Movimientos</li>
+<li onclick="window.location.href='reportes.html'">📊 Reportes</li>           
+ <li>👥 Usuarios</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HEADER -->
+        <div class="topbar">
+            <h1>Inventario</h1>
+            <div class="user">
+                👷 Estrella Isamar
+            </div>
+        </div>
+
+        <!-- BOTÓN -->
+        <button class="btn" onclick="agregarProducto()">+ Nuevo Producto</button>
+
+        <!-- STATS -->
+        <div class="stats">
+            <div class="card green">
+                <h3 id="stockTotal">0</h3>
+                <p>En Stock</p>
+            </div>
+            <div class="card orange">
+                <h3 id="bajoStock">0</h3>
+                <p>Bajo Stock</p>
+            </div>
+            <div class="card red">
+                <h3 id="agotados">0</h3>
+                <p>Agotados</p>
+            </div>
+        </div>
+
+        <!-- TABLA -->
+        <div class="tabla-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Ubicación</th>
+                        <th>Estado</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla"></tbody>
+            </table>
+
+        </div>
+ 
+
+
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

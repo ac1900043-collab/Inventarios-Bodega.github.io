@@ -1,0 +1,8 @@
+{
+  "name": "Inventario",
+  "short_name": "Inventario",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2a5298"
+}
